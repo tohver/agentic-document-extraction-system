@@ -75,7 +75,7 @@ uv sync
 uv run policy-extractor run data/policies/ --out runs/latest --mode replay
 uv run policy-extractor eval runs/latest --gold data/gold
 
-# Tests, types, lint (all offline; 113 tests)
+# Tests, types, lint (all offline; 134 tests)
 uv run pytest
 uv run mypy src/
 uv run ruff check . && uv run ruff format --check .
@@ -99,7 +99,7 @@ the recordings and fails on a missing one instead of calling the network.
 ## Known limitations
 
 - **Tuned on its own test set.** The 22 documents were also used to tune the field definitions,
-  so the accuracy above is optimistic. A held-out set is the next step.
+  so the measured accuracy (99.7% of fields) is optimistic. A held-out set is the next step.
 - **Small synthetic set, text not PDFs.** 22 fictional documents; OCR noise is only simulated
   (document 011).
 - **The confidence threshold is a starting point.** Five correct documents were held back by
