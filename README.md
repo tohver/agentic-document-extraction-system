@@ -109,3 +109,8 @@ the recordings and fails on a missing one instead of calling the network.
 
 
 Python 3.14, uv, the official `anthropic` SDK, Pydantic, Typer, pytest, mypy (strict), ruff.
+
+## Origin
+
+Started from a course exercise on LLM extraction; the pipeline was then redesigned and extended.
+10 of the 22 sample documents come from that exercise.
